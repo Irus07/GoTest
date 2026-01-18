@@ -1,70 +1,32 @@
-*~
-\#*
-.#*
-*.o
-*.a
+# If you prefer the allow list template instead of the deny list, see community template:
+# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
+#
+# Binaries for programs and plugins
 *.exe
+*.exe~
 *.dll
-*.obj
-*.pdb
-*.lib
-*.exp
-*.log
-*.bz2
-*.zip
-.gdb_history
-a.out
-tcc_g
-tcc
-tcc_c
-tcc_p
-*-tcc
-libtcc*.def
+*.so
+*.dylib
 
-config*.h
-*_.h
-config*.mak
-config.texi
-conftest*
-c2str
-tags
-TAGS
-tcc.1
-*.pod
-*.tcov
-tcc-doc.html
-tcc-doc.info
+# Test binary, built with `go test -c`
+*.test
 
-win32/doc
-win32/examples/libtcc_test.c
-win32/libtcc
-win32/lib/32
-win32/lib/64
-win32/include/float.h
-win32/include/stdalign.h
-win32/include/stdarg.h
-win32/include/stdbool.h
-win32/include/stddef.h
-win32/include/stdnoreturn.h
-win32/include/varargs.h
-win32/include/tcclib.h
-win32/include/tccdefs.h
-win32/include/stdatomic.h
-win32/include/tgmath.h
+# Code coverage profiles and other test artifacts
+*.out
+coverage.*
+*.coverprofile
+profile.cov
 
-tests/tcctest[1234]
-tests/tcctest.gcc
-tests/*.out*
-tests/*.ref
-tests/*.txt
-tests/*.gcc
-tests/*-cc*
-tests/*-tcc*
-tests/libtcc_test
-tests/libtcc_test_mt
-tests/asm-c-connect
-tests/asm-c-connect-sep
-tests/vla_test
-tests/hello
-tests/tests2/fred.txt
-libtcc.dylib
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# env file
+.env
+
+# Editor/IDE
+# .idea/
+# .vscode/
